@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AWES by EVERFORM — an autonomous AI execution system in development, designed to orchestrate workflows with independent validation and execution control.">
+<meta name="theme-color" content="#101319">
+<title>AWES — Autonomous AI Execution System | EVERFORM</title>
+<style>
+:root{color-scheme:dark;--bg:#101319;--panel:#171c24;--line:#303944;--ink:#f2f4f6;--muted:#b1b9c5;--accent:#a2dfc3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(1080px,calc(100% - 64px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);gap:20px}.brand{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:750;letter-spacing:-.055em}.mark{width:28px;height:28px}.navlinks{display:flex;gap:26px;font-size:13px;color:var(--muted)}.navlinks a:hover,.footer a:hover{color:var(--accent)}.eyebrow{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:650}.hero{padding:90px 0 64px;display:grid;grid-template-columns:1.25fr 1fr;gap:54px;align-items:center}.status{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:30px;padding:5px 12px;font-size:12px;color:var(--muted)}.status:before{content:"";width:7px;height:7px;background:var(--accent);border-radius:50%}h1{font-size:clamp(42px,5.5vw,70px);font-weight:620;letter-spacing:-.062em;line-height:1.05;margin:20px 0}h1 span{color:var(--accent)}.lead{max-width:600px;font-size:18px;color:var(--muted);margin:0 0 28px}.link{display:inline-block;font-size:14px;border:1px solid #647a73;padding:11px 18px;border-radius:6px;color:var(--ink)}.link:hover{background:#23352e}.diagram{border:1px solid var(--line);background:linear-gradient(150deg,#1b222c,#141922);padding:24px;border-radius:14px}.diagram-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}.node{padding:15px 17px;background:#10151d;border:1px solid #384552;border-radius:8px;display:flex;align-items:center;gap:14px}.node .num{font-family:ui-monospace,monospace;color:var(--accent);font-size:12px}.node strong{display:block;font-size:15px}.node small{display:block;color:var(--muted);font-size:12px}.connector{text-align:center;color:#77958a;font-size:22px;line-height:30px}.gate{border-color:#50796b}.diagram-note{font-size:12px;color:var(--muted);margin:18px 0 0}.section{padding:54px 0;border-top:1px solid var(--line)}.section h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.045em;line-height:1.18;font-weight:620;margin:10px 0 16px}.section p{max-width:720px;color:var(--muted)}.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}.feature{padding:25px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}.feature .index{font-size:12px;color:var(--accent);font-family:ui-monospace,monospace}.feature h3{font-size:18px;margin:12px 0 6px}.feature p{font-size:14px;margin:0}.status-section{display:grid;grid-template-columns:1fr 1fr;gap:30px}.status-section p{margin-top:0}.footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}@media(max-width:760px){.wrap{width:calc(100% - 36px)}.hero{grid-template-columns:1fr;gap:30px;padding:54px 0 40px}.navlinks{gap:15px}.features,.status-section{grid-template-columns:1fr}.section{padding:36px 0}.nav{padding:19px 0}.lead{font-size:16px}}@media(max-width:360px){.navlinks{gap:9px;font-size:12px}.wrap{width:calc(100% - 28px)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+<a class="brand" href="#top" aria-label="AWES home"><svg class="mark" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M3 24 14 4l11 20M8 15h12" stroke="#a2dfc3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>AWES</a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#system">The system</a><a href="#development">Development</a></nav>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="headline">
+<div><div class="status">Proof of concept · EVERFORM</div><p class="eyebrow" style="margin-top:28px">Autonomous AI Execution System</p>
+<h1 id="headline">Beyond AI assistance.<br><span>Towards autonomous execution.</span></h1>
+<p class="lead">AWES is being developed to turn structured workflows into reliable AI execution — with independent orchestration, verifiable outputs and controlled progression.</p>
+<a class="link" href="#system">Explore the system &rarr;</a>
+</div>
+<div class="diagram" aria-label="Illustrative target workflow">
+<div class="diagram-label">Target execution model</div>
+<div class="node"><span class="num">01</span><div><strong>Execute</strong><small>Run the current workflow task.</small></div></div>
+<div class="connector" aria-hidden="true">&darr;</div>
+<div class="node gate"><span class="num">02</span><div><strong>Validate</strong><small>Check the output against acceptance criteria.</small></div></div>
+<div class="connector" aria-hidden="true">&darr;</div>
+<div class="node"><span class="num">03</span><div><strong>Advance</strong><small>Proceed only when the required gate passes.</small></div></div>
+<p class="diagram-note">If validation fails, the intended system blocks progression and coordinates recovery. This diagram describes the design goal, not a live demonstration.</p>
+</div>
+</section>
+<section class="section" id="system">
+<div class="eyebrow">The system</div>
+<h2>Give AI a workflow.<br>Not another layer of supervision.</h2>
+<p>Complex tasks often require multiple dependent steps, explicit outputs and acceptance criteria. AWES aims to manage the execution of those workflows so that users do not have to manually coordinate every step.</p>
+<div class="features">
+<article class="feature"><div class="index">01 / TRACK</div><h3>Execution tracking</h3><p>Maintain an independent record of task state, dependencies and execution evidence.</p></article>
+<article class="feature"><div class="index">02 / VERIFY</div><h3>Independent validation</h3><p>Evaluate intermediate outputs against defined requirements before accepting them.</p></article>
+<article class="feature"><div class="index">03 / CONTROL</div><h3>Controlled progression</h3><p>Gate dependent tasks so that incomplete or invalid outputs cannot advance within the controlled workflow.</p></article>
+<article class="feature"><div class="index">04 / RECOVER</div><h3>Autonomous recovery</h3><p>Coordinate correction and revalidation of failed tasks, reducing the need for manual intervention.</p></article>
+</div>
+</section>
+<section class="section status-section" id="development">
+<div><div class="eyebrow">Development</div><h2>Built for the way people already use AI.</h2></div>
+<div><p>AWES is a pre-launch product developed by EVERFORM. The intended experience is an integration within ChatGPT, where users provide a workflow and its inputs and receive a validated result.</p><p>We are currently testing the technical mechanisms and platform permissions required for that experience. User-authorized inference through existing ChatGPT plan entitlements is a design objective, subject to platform eligibility and approval. AWES is not yet generally available.</p></div>
+</section>
+</main>
+<footer class="footer"><span>EVERFORM · AWES · 2026</span><a href="https://github.com/thonguyen183/awes">Project website repository &nearr;</a></footer>
+</div>
+</body>
+</html>
